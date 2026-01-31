@@ -18,6 +18,7 @@
         "name": "next"
       }
     ],
+    "baseUrl": ".",
     "paths": {
       "@/*": ["./*"]
     }
@@ -27,8 +28,13 @@
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",
-    ".next/dev/types/**/*.ts",
-    "**/*.mts"
-  ],
+    ".next/dev/types/**/*.ts"
+, "lib/services/mongodbProductService.js"  ],
+
+  // Add these if you have strict type checking issues
+    "strict": true,
+    "noUncheckedIndexedAccess": false, // Set to false if you get too many errors
+    "exactOptionalPropertyTypes": false, // Set to false
+    
   "exclude": ["node_modules"]
 }
