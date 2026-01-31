@@ -20,7 +20,9 @@
     "db:health": "tsx lib/db/index.ts --health",
     "db:clear": "tsx lib/db/index.ts --clear",
     "db:export": "tsx lib/db/index.ts --export",
-    "db:import": "tsx lib/db/index.ts --import"
+    "db:import": "tsx lib/db/index.ts --import",
+    "buildCommand": "pnpm run build",
+  "installCommand": "pnpm install --ignore-scripts=false"
   },
   "dependencies": {
     "clsx": "^2.1.1",

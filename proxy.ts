@@ -1,12 +1,8 @@
-// middleware.ts (at root or /src)
+// proxy.ts (at root or /src)
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
-/**
- * FIX: The function MUST be named 'middleware' if the file is middleware.ts
- * or named 'proxy' if the file is proxy.ts
- */
-export async function middleware(request: NextRequest) {
+export async function proxy(request: NextRequest) { // ← Change this line
   const { pathname } = request.nextUrl;
 
   // 1. Redirect image-like product URLs to clean URLs
@@ -40,7 +36,6 @@ export async function middleware(request: NextRequest) {
   return NextResponse.next();
 }
 
-// Ensure the matcher is exported as 'config'
 export const config = {
   matcher: [
     '/product/:path*',

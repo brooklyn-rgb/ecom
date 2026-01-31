@@ -14,6 +14,9 @@ const nextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
+  experimental: {
+    middleware: true, // Keep this for backward compatibility
+  },
 };
 
 module.exports = nextConfig;
